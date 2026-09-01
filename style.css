@@ -265,3 +265,130 @@ header h1{
         padding: 40px 20px 15px;
     }
 }
+/* ==========================================
+   DARK / LIGHT MODE
+   ========================================== */
+
+.theme-toggle {
+    border: none;
+    outline: none;
+    padding: 9px 15px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    background: #222;
+    color: #fff;
+    transition: all 0.3s ease;
+}
+
+.theme-toggle:hover {
+    transform: scale(1.05);
+}
+
+
+/* ==========================================
+   DARK MODE
+   ========================================== */
+
+body.dark-mode {
+    background-color: #121212;
+    color: #ffffff;
+}
+
+
+/* Header */
+
+body.dark-mode .company {
+    background-color: #181818;
+    color: #ffffff;
+}
+
+
+/* Navbar */
+
+body.dark-mode .navbar {
+    background-color: #1e1e1e;
+}
+
+
+/* Navbar links */
+
+body.dark-mode .nav-links a {
+    color: #ffffff;
+}
+
+
+/* Search input */
+
+body.dark-mode #searchBar {
+    background-color: #222;
+    color: #ffffff;
+    border: 1px solid #555;
+}
+
+body.dark-mode #searchBar::placeholder {
+    color: #aaa;
+}
+
+
+/* Company cards */
+
+body.dark-mode .company-card {
+    background-color: #1e1e1e;
+    color: #ffffff;
+    border-color: #333;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.5);
+}
+
+
+/* Card headings */
+
+body.dark-mode .company-card h2 {
+    color: #ffffff;
+}
+
+
+/* Card paragraphs */
+
+body.dark-mode .company-card p {
+    color: #cccccc;
+}
+
+
+/* Career links */
+
+body.dark-mode .company-card a {
+    color: #66b3ff;
+}
+
+
+/* Footer */
+
+body.dark-mode .footer {
+    background-color: #0d0d0d;
+    color: #ffffff;
+}
+
+
+/* Footer headings */
+
+body.dark-mode .footer h3,
+body.dark-mode .footer h4 {
+    color: #ffffff;
+}
+
+
+/* Footer links */
+
+body.dark-mode .footer a {
+    color: #cccccc;
+}
+
+
+/* Dark mode button */
+
+body.dark-mode .theme-toggle {
+    background-color: #ffffff;
+    color: #222;
+}
